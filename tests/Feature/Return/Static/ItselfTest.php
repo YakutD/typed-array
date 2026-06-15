@@ -13,6 +13,7 @@ test('set', function () {
     expect($typedArray[0])->toBe($etalonValue);
 
     expect(fn() => $typedArray->set('wrong type'))->toThrow(TypeError::class);
+    expect(fn() => $typedArray->fixLength()->set(100))->toThrow(Exception::class);
 });
 
 test('fixLength', function () {

@@ -1,0 +1,29 @@
+{
+    "name": "multihanded/typed-array",
+    "description": "Typed array implementation class for PHP.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Daniil Egorov",
+            "email": "multihanded@outlook.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.0"
+    },
+    "require-dev": {
+        "pestphp/pest": ">=0.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "MultihandED\\TypedArray\\": "src/",
+            "MultihandED\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    }
+}
